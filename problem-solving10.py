@@ -49,6 +49,12 @@ else:
     for i in range(1,num+1):
         fact=fact*i
     print("The factorial of number is",fact)
+#Find factors of number
+number=int(input("Enter a number:"))
+print("The factors of the number are:")
+for i in range(1,number+1):
+    if number%i==0:
+        print(i)
 #palindrome number
 num=int(input("Enter a number:"))
 rev=0
@@ -79,9 +85,4 @@ num2=int(input("Enter second number"))
 while num2:
     num1,num2=num2,num1%num2
 print("The GCD of the two numbers is:",num1)
-#Find factors of number
-number=int(input("Enter a number:"))
-print("The factors of the number are:")
-for i in range(1,number+1):
-    if number%i==0:
-        print(i)
+
